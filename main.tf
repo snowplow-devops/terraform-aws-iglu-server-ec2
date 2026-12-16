@@ -1,6 +1,6 @@
 locals {
   module_name    = "iglu-server-ec2"
-  module_version = "0.6.3"
+  module_version = "0.6.5"
 
   app_name    = "iglu-server"
   app_version = var.app_version
