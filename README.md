@@ -36,7 +36,7 @@ locals {
 
 module "iglu_rds" {
   source  = "snowplow-devops/rds/aws"
-  version = "0.2.0"
+  version = "0.6.2"
 
   name        = "iglu-rds"
   vpc_id      = var.vpc_id
@@ -48,7 +48,7 @@ module "iglu_rds" {
 
 module "iglu_lb" {
   source  = "snowplow-devops/alb/aws"
-  version = "0.2.0"
+  version = "0.2.3"
 
   name              = "iglu-lb"
   vpc_id            = var.vpc_id
